@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SignSpeak-Smart-Glove/static/css/main.e452a2c4.css",
+    "main.js": "/SignSpeak-Smart-Glove/static/js/main.b622e911.js",
+    "index.html": "/SignSpeak-Smart-Glove/index.html",
+    "main.e452a2c4.css.map": "/SignSpeak-Smart-Glove/static/css/main.e452a2c4.css.map",
+    "main.b622e911.js.map": "/SignSpeak-Smart-Glove/static/js/main.b622e911.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e452a2c4.css",
+    "static/js/main.b622e911.js"
+  ]
+}
